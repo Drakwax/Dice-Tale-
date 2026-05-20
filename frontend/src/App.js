@@ -43,7 +43,7 @@ function App() {
       </BrowserRouter>
       <Toaster
         theme="dark"
-        position="top-right"
+        position="bottom-right"
         toastOptions={{
           className:
             "!rounded-none !border-2 !border-[#374151] !bg-[#0d0d0d] !text-[#f3f4f6] !font-mono",
