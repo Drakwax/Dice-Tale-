@@ -1,0 +1,120 @@
+{
+  "theme_and_archetype": {
+    "theme": "Dark",
+    "archetype": "4 (Swiss & High-Contrast) - Gritty Underground Brutalist Variant",
+    "vibe": "Raw, edgy, gritty, unpolished, underground cyber/brutalism.",
+    "rationale": "The user explicitly requested an 'Underground' vibe. This aligns perfectly with a dark brutalist aesthetic, utilizing high contrast, monospace fonts, heavy borders, and harsh colors instead of standard soft SaaS UI."
+  },
+  "typography": {
+    "strategy": "The 'Swiss Brutalist' paired with 'Terminal/Typewriter'. Harsh, expressive headings mixed with raw monospace body text.",
+    "fonts": {
+      "headings": {
+        "family": "Anton",
+        "weight": "font-black",
+        "description": "Massive, condensed, poster-like impact. Used for story titles and main UI headings."
+      },
+      "body": {
+        "family": "JetBrains Mono",
+        "weight": "font-normal",
+        "description": "Raw, unpolished, terminal feel. Perfect for the underground story reader and UI data."
+      },
+      "accent": {
+        "family": "Chivo",
+        "weight": "font-bold",
+        "description": "Used for buttons and mid-level labels."
+      }
+    },
+    "scale": {
+      "h1": "text-5xl sm:text-6xl tracking-tighter uppercase",
+      "h2": "text-3xl sm:text-4xl tracking-tight uppercase",
+      "h3": "text-2xl tracking-tight uppercase",
+      "body": "text-base leading-relaxed tracking-tight",
+      "labels": "text-xs tracking-[0.2em] uppercase"
+    }
+  },
+  "colors": {
+    "background": {
+      "main": "#050505",
+      "surface": "#121212",
+      "paper": "#1A1A1A",
+      "description": "Deep void black and tinted charcoal greys."
+    },
+    "text": {
+      "primary": "#F3F4F6",
+      "secondary": "#9CA3AF",
+      "muted": "#4B5563",
+      "inverted": "#050505"
+    },
+    "brand_accents": {
+      "primary": "#E53935",
+      "primary_hover": "#EF5350",
+      "secondary": "#EAB308",
+      "secondary_hover": "#FDE047",
+      "description": "Signal Red and Acid Yellow for interactive triggers."
+    },
+    "borders": {
+      "default": "#374151",
+      "harsh": "#E53935",
+      "focus": "#EAB308"
+    }
+  },
+  "layout_and_spacing": {
+    "strategy": "Bento Grid Mode A (Tetris Grid) combined with harsh grid lines (The 'Technical' Look).",
+    "container_padding": "p-6 md:p-12",
+    "grid_gaps": "gap-4 md:gap-8",
+    "surface_treatment": "No rounded corners (rounded-none). 1px to 2px solid harsh borders. Grid items have border-r border-b for exposed skeleton look."
+  },
+  "components": {
+    "buttons": "Flat background, rounded-none, border-2 border-transparent hover:border-white transition-all. Primary is Signal Red with white text. Hover state translates slightly (-translate-y-1) with a hard drop shadow (shadow-[4px_4px_0_0_#F3F4F6]).",
+    "cards": "rounded-none, border border-gray-700 bg-[#121212]. Hover state features an inner 1px border of Acid Yellow or Signal Red. No soft shadows; use hard block shadows if any.",
+    "inputs_and_selects": "Shadcn components heavily stripped. rounded-none, border border-gray-600 bg-transparent text-white focus:ring-0 focus:border-yellow-500.",
+    "dice_trigger": "Massive central interactive element. Use the generated dice image or an SVG, combined with heavy Framer Motion shaking/rolling animation. Click trigger flashes red/yellow.",
+    "page_flipper": "A brutalist reader. Not a soft 'book' but a terminal/dossier file reader. Charcoal background, monospace text, visible page numbering (e.g., [PAGE 01 // 12]), harsh next/prev block buttons.",
+    "story_size_selector": "Segmented control or massive toggle buttons in a bento grid. Short/Medium/Long/Epic shown as harsh badges.",
+    "library_grid": "Dense bento grid showing saved stories. Use the generated book cover for empty states. Actions (Load/Delete/Export) available on hover as harsh blocky tooltips."
+  },
+  "motion": {
+    "general": "Snappy, robotic, zero bounce. easing: cubic-bezier(0.85, 0, 0.15, 1).",
+    "dice_roll": "Rapid rotation, violent shake, glitch effect (opacity flickering) on resolve.",
+    "story_reveal": "Text decrypt/scramble effect (ASCII characters flipping into the actual story text) or a harsh staggered fade-in."
+  },
+  "media": {
+    "backgrounds": {
+      "gritty_bg": "https://static.prod-images.emergentagent.com/jobs/0d27abb6-0943-4161-8e5f-f1ad3bcb44d2/images/4ff831035a6ecf3bd4476f9faec5cd1a28e8e7cd01dcbf518aba8c13c0eb3818.png",
+      "description": "Use as a fixed background overlay with opacity-20 and mix-blend-screen/overlay to add noise to the entire app."
+    },
+    "story_covers": {
+      "default_cover": "https://static.prod-images.emergentagent.com/jobs/0d27abb6-0943-4161-8e5f-f1ad3bcb44d2/images/a1927b2ab531af84e675311eea9ae7d465bdaf407a14ef38b50952b6439ac00e.png",
+      "description": "Use this as the thumbnail for saved stories in the library grid."
+    },
+    "hero": {
+      "hero_art": "https://static.prod-images.emergentagent.com/jobs/0d27abb6-0943-4161-8e5f-f1ad3bcb44d2/images/4a7a3a76b830ae0c8019ef6591d0047e12beb23ee14d1d975d0654e1b5001c42.png",
+      "description": "Use in the landing/hero section before generating a story, maybe inside a hero bento box."
+    },
+    "icons": {
+      "dice": "https://static.prod-images.emergentagent.com/jobs/0d27abb6-0943-4161-8e5f-f1ad3bcb44d2/images/38be358f3620d21b1a006f829ec72da5e8c6192a72e83c93813a1a026a45d134.png",
+      "description": "The interactive dice image. Make it clickable and apply CSS filters to make it blend with the dark background."
+    }
+  },
+  "accessibility": {
+    "focus_states": "focus:outline-none focus:ring-2 focus:ring-yellow-500 focus:ring-offset-2 focus:ring-offset-black",
+    "contrast": "APCA approved. Ensure text over the gritty background has sufficient text-shadow or a solid background wrapper."
+  },
+  "instructions_to_main_agent": [
+    "Use pure HTML/Tailwind for the landing/dashboard layout to achieve the brutalist grid (no standard Shadcn cards).",
+    "Use JetBrains Mono for the story reader text and Anton for the story titles.",
+    "Implement the dice roll as a large interactive element that passes a 1-6 value to the AI prompt.",
+    "For the Page Flipper, do NOT use a skeuomorphic 'real book' UI. Use a brutalist 'Terminal Pager' or 'Dossier Viewer' with harsh NEXT/PREV buttons, to keep the underground vibe.",
+    "Ensure the PDF export and print layouts are styled with a raw, typewriter/dossier aesthetic (black text, monospace font on white paper for printing).",
+    "Every button and interactive element must use rounded-none and sharp borders.",
+    "Add 'data-testid' to all buttons (e.g., data-testid='dice-roll-btn', data-testid='story-export-btn', data-testid='story-delete-btn')."
+  ],
+  "dependencies": {
+    "fonts": [
+      "Anton",
+      "JetBrains Mono",
+      "Chivo"
+    ],
+    "icons": "lucide-react"
+  }
+}
